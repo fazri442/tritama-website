@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class profile_company extends Model
 {
-    protected $table = 'profile_companies';
+    protected $table = 'profile_company';
 
     protected $fillable = [
         'name_company',

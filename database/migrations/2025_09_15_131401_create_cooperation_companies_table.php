@@ -11,7 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('cooperation_companies', function (Blueprint $table) {
+        Schema::create('cooperation_company', function (Blueprint $table) {
             $table->id();
             $table->string('company_name');
             $table->string('field_of_collaboration');
@@ -30,6 +30,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('cooperation_companies');
+        Schema::dropIfExists('cooperation_company');
     }
 };

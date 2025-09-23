@@ -11,7 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('profile_companies', function (Blueprint $table) {
+        Schema::create('profile_company', function (Blueprint $table) {
             $table->id();
             $table->text('name_company');
             $table->string('logo_company')->nullable();
@@ -30,6 +30,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('profile_companies');
+        Schema::dropIfExists('profile_company');
     }
 };
